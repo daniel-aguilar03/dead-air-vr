@@ -2,9 +2,7 @@
 
 **Three players. Three rooms. One reactor.** A co-op VR game by [Daniel Aguilar](https://daniel-aguilar03.github.io/) and Olivier Morsink for the University of Georgia’s Virtual Reality course, Fall 2026.
 
-[Watch the 36-second trailer](https://daniel-aguilar03.github.io/dead-air-vr/#trailer) · [Explore the project](https://daniel-aguilar03.github.io/dead-air-vr/)
-
-[![Dead Air at Bellwether Station trailer](media/shift-ad-cover.webp)](https://daniel-aguilar03.github.io/dead-air-vr/#trailer)
+[Explore the project](https://daniel-aguilar03.github.io/dead-air-vr/)
 
 ## How the crew works
 
@@ -19,6 +17,6 @@ The demo spans three shifts. First the team learns the repair sequence. Then two
 
 ## About this repository
 
-This is the public project website and media archive, forked from [Team Morguilar’s UGA showcase](https://github.com/da42450/morguilar). It contains the gameplay trailer, English captions, screenshots and team credits. The game source and builds are restricted to the UGA class.
+This is the public project website and media archive, forked from [Team Morguilar’s UGA showcase](https://github.com/da42450/morguilar). It contains screenshots, a guide to the three roles and team credits. The game source and builds are restricted to the UGA class.
 
 To preview the website locally, run `python3 -m http.server 8000` in the repository root and open [localhost:8000](http://localhost:8000/).
